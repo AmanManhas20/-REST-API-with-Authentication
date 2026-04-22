@@ -1,0 +1,14 @@
+{
+  "name": "backend-assignment-demo",
+  "version": "1.0.0",
+  "description": "Backend developer intern assignment: auth, RBAC, CRUD, docs, and demo UI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

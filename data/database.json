@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "usr_3938af24eeaa",
+      "name": "Aman Manhas",
+      "email": "manhasaman44@gmail.com",
+      "role": "user",
+      "passwordHash": "36fb9e8e4f8784007646f24ec836cad3:49ab2d3c07c395678752f1a3faf6793a7b03737f4d13c351cc2f5bfd2c483a474fc825eac32b4817082a865ca3ff7c425649e9021330e04bf9b3bdb97a876f7a",
+      "createdAt": "2026-04-22T09:41:47.369Z"
+    }
+  ],
+  "notes": [],
+  "meta": {
+    "createdAt": "2026-04-22T00:00:00.000Z",
+    "updatedAt": "2026-04-22T09:41:47.369Z"
+  }
+}

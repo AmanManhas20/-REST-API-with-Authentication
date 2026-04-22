@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrimeTrade Assignment Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Backend Assignment</p>
+          <h1>PrimeTrade Notes Dashboard</h1>
+          <p class="subcopy">
+            A minimal interface for authentication, role checks, and protected
+            note management.
+          </p>
+        </div>
+        <div class="topbar-actions">
+          <button id="load-profile" class="secondary-button" type="button">My Profile</button>
+          <button id="load-users" class="secondary-button" type="button">Admin Users</button>
+          <a class="doc-link" href="/api-docs" target="_blank">OpenAPI Spec</a>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="main-column">
+          <article class="panel card" id="auth-card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Authentication</p>
+                <h2>Register or sign in</h2>
+              </div>
+            </div>
+
+            <div class="auth-grid">
+              <form id="register-form" class="stack">
+                <h3>Create account</h3>
+                <input name="name" placeholder="Full name" required />
+                <input name="email" type="email" placeholder="Email address" required />
+                <input
+                  name="password"
+                  type="password"
+                  placeholder="Password (min 8 chars)"
+                  required
+                />
+                <select name="role">
+                  <option value="user">User</option>
+                  <option value="admin">Admin</option>
+                </select>
+                <button type="submit">Register</button>
+              </form>
+
+              <form id="login-form" class="stack">
+                <h3>Sign in</h3>
+                <input name="email" type="email" placeholder="Email address" required />
+                <input name="password" type="password" placeholder="Password" required />
+                <button type="submit">Login</button>
+              </form>
+            </div>
+          </article>
+
+          <article class="panel card" id="notes-card">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Notes CRUD</p>
+                <h2>Create and manage protected notes</h2>
+              </div>
+              <div class="toolbar">
+                <button id="refresh-notes" class="secondary-button" type="button">Refresh</button>
+                <button id="logout" class="ghost-button" type="button">Clear Session</button>
+              </div>
+            </div>
+
+            <form id="note-form" class="stack note-form">
+              <input name="title" placeholder="Note title" required />
+              <textarea name="content" rows="5" placeholder="Write note content" required></textarea>
+              <div class="inline-fields">
+                <select name="status">
+                  <option value="draft">Draft</option>
+                  <option value="active">Active</option>
+                  <option value="archived">Archived</option>
+                </select>
+                <button type="submit">Create Note</button>
+              </div>
+            </form>
+          </article>
+        </section>
+
+        <aside class="side-column" id="docs-card">
+          <div id="session" class="panel status-panel">
+            <p class="eyebrow">Session</p>
+            <h3>Current user</h3>
+            <pre>No active session yet.</pre>
+          </div>
+
+          <div id="messages" class="panel status-panel">
+            <p class="eyebrow">API Response</p>
+            <h3>Latest response</h3>
+            <pre>Responses will appear here.</pre>
+          </div>
+
+          <div id="notes-list" class="panel status-panel">
+            <p class="eyebrow">Protected Notes</p>
+            <h3>Notes</h3>
+            <div class="empty">No notes loaded yet.</div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
